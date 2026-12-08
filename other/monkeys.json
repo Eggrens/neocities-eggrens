@@ -181,6 +181,13 @@
       "top_path": "Megalodon",
       "mid_path": "Giganotosaurus",
       "bot_path": "Pouākai"
+    },
+    {
+      "name": "Bloonscrapper",
+      "portrait": "BTD6_000-Bloonscrapper.png",
+      "top_path": "Omni-Scrapper",
+      "mid_path": "Molten Maw",
+      "bot_path": "Roving Instrument Of Termination"
     }
   ]
 }
